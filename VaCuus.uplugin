@@ -23,8 +23,7 @@
 		"Linux",
 		"LinuxArm64",
 		"Android",
-		"IOS",
-		"Wasm"
+		"IOS"
 	],
 	"Modules": [
 		{
@@ -37,8 +36,7 @@
 				"Linux",
 				"LinuxArm64",
 				"Android",
-				"IOS",
-				"Wasm"
+				"IOS"
 			]
 		},
 		{
@@ -51,8 +49,7 @@
 				"Linux",
 				"LinuxArm64",
 				"Android",
-				"IOS",
-				"Wasm"
+				"IOS"
 			]
 		},
 		{
@@ -65,8 +62,7 @@
 				"Linux",
 				"LinuxArm64",
 				"Android",
-				"IOS",
-				"Wasm"
+				"IOS"
 			]
 		},
 		{
@@ -79,8 +75,7 @@
 				"Linux",
 				"LinuxArm64",
 				"Android",
-				"IOS",
-				"Wasm"
+				"IOS"
 			]
 		},
 		{
